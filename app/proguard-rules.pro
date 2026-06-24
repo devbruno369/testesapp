@@ -1,0 +1,4 @@
+-keep class com.google.mediapipe.** { *; }
+-keep class com.compulsorycoach.ai.data.** { *; }
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
