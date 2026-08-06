@@ -1,0 +1,94 @@
+/**
+ * OrtoColuna Care - estilos do front-end.
+ * Complementam o Bootstrap 5; nada aqui redefine classes do tema.
+ */
+
+.occ-wrap {
+	--occ-radius: 0.75rem;
+	color: #212529;
+}
+
+.occ-wrap .card {
+	border-radius: var(--occ-radius);
+}
+
+.occ-avatar {
+	width: 70px;
+	height: 70px;
+}
+
+/* Caixa dos gráficos: altura fixa para o Chart.js não crescer sem limite. */
+.occ-chart-box {
+	position: relative;
+	width: 100%;
+	height: 250px;
+}
+
+.occ-chart-box-sm {
+	height: 240px;
+}
+
+/* Tabelas longas em telas pequenas. */
+.occ-wrap .table td,
+.occ-wrap .table th {
+	vertical-align: middle;
+}
+
+.occ-wrap .occ-resumo {
+	display: block;
+	max-width: 38rem;
+	white-space: normal;
+}
+
+/* Estado de carregamento dos botões. */
+.occ-wrap button[disabled] {
+	opacity: 0.65;
+	cursor: not-allowed;
+}
+
+.occ-spinner {
+	display: inline-block;
+	width: 1rem;
+	height: 1rem;
+	margin-right: 0.35rem;
+	vertical-align: -0.15em;
+	border: 0.15em solid currentColor;
+	border-right-color: transparent;
+	border-radius: 50%;
+	animation: occ-spin 0.75s linear infinite;
+}
+
+@keyframes occ-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.occ-spinner {
+		animation-duration: 3s;
+	}
+}
+
+/* Escala de dor. */
+.occ-wrap .occ-range {
+	flex: 1 1 auto;
+}
+
+/* Lista de alternativas: destaque ao selecionar. */
+.occ-wrap .list-group-item:has(input:checked) {
+	background-color: rgba(13, 110, 253, 0.06);
+	border-color: rgba(13, 110, 253, 0.35);
+}
+
+/* Impressão dos relatórios abertos em nova janela. */
+.occ-print-body {
+	padding: 20px;
+	background: #fff;
+	color: #333;
+}
+
+.occ-print-body .card {
+	border: 1px solid #dee2e6 !important;
+	box-shadow: none !important;
+}
